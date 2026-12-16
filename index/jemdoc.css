@@ -216,6 +216,34 @@ ul, ol, dl {
 	font-weight: bold;
 }
 
+/* Homepage header: photo left, info vertically centred right */
+td.profile-photo {
+	width: 260px;
+	vertical-align: middle;
+}
+
+td.profile-info {
+	vertical-align: middle;
+	padding-left: 1em;
+}
+
+/* Research-topic tags */
+.tags {
+	margin-top: 0.8em;
+}
+
+.tags span {
+	display: inline-block;
+	margin: 0 0.4em 0.5em 0;
+	padding: 0.2em 0.7em;
+	font-size: 85%;
+	color: #224b8d;
+	background: #eef3fa;
+	border: 1px solid #d5e0f0;
+	border-radius: 999px;
+	white-space: nowrap;
+}
+
 /* Projects page: one project per row, image left, text right */
 table.projects {
 	width: 100%;
